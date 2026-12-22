@@ -61,7 +61,7 @@ const NEWS = [
     category: "지역",
     title: "그린플러드 터널, 괴생명체 목격 신고 잇따라... 개척자 소속을 중심으로 정찰 현장 조수 착수",
     subtitle: "인근 운전자들 '사람과 비슷하지만 분명, 사람은 아니었다' 증언.",
-    date: "2026.12.20",
+    date: "2026.12.02",
     time: "18:40",
     author: "H.I.D. 지역부",
     image: "news-images/article-003.png",
