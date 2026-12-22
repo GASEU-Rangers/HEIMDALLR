@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="H.I.D. 뉴스 - 가상 뉴스 웹사이트">
+  <title>H.I.D. 뉴스</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="top-strip">
+    <div class="top-strip-inner">
+      <span>H.I.D.</span>
+      <time id="today"></time>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#/" aria-label="H.I.D. 뉴스 홈">H.I.D. 뉴스</a>
+    <button class="search-toggle" id="searchToggle" type="button" aria-label="검색창 열기">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    </button>
+  </header>
+
+  <nav class="main-nav" aria-label="뉴스 카테고리">
+    <a href="#/" data-category="전체" class="active">⌂</a>
+    <a href="#/category/사회" data-category="사회">사회</a>
+    <a href="#/category/과학·기술" data-category="과학·기술">과학·기술</a>
+    <a href="#/category/문화" data-category="문화">문화</a>
+  </nav>
+
+  <form class="search-panel" id="searchForm">
+    <label class="sr-only" for="searchInput">뉴스 검색</label>
+    <input id="searchInput" type="search" placeholder="검색어를 입력하세요.">
+    <button type="submit">검색</button>
+  </form>
+
+  <main id="app" class="page-shell" aria-live="polite"></main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><strong>H.I.D. NEWS</strong><span>독립적인 시각으로 전하는 가상 뉴스</span></div>
+      <a href="#/">처음으로</a>
+    </div>
+  </footer>
+</body>
+</html>

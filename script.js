@@ -1,0 +1,265 @@
+/*
+  H.I.D. 뉴스 콘텐츠 관리
+  새 기사를 추가할 때 아래 NEWS 배열에 객체를 하나 더 작성하세요.
+  이미지 파일은 news-images 폴더에 넣고 image 값에 경로를 적으면 됩니다.
+*/
+const NEWS = [
+  {
+    id: "article-001",
+    category: "사회",
+    title: "철길 아래 물길, 청류천이 시민의 산책로로 돌아온다",
+    subtitle: "도심을 가로지르는 1.8km 산책로가 시민 곁으로 돌아옵니다.",
+    date: "2026.12.22",
+    time: "10:00",
+    author: "H.I.D. 뉴스 편집부",
+    image: "news-images/article-001.jpg",
+    imageAlt: "청류천 산책로와 철교",
+    summary: "도심을 가로지르는 1.8km 산책로가 다시 시민 곁으로 돌아옵니다.",
+    briefing: true,
+    featured: true,
+    body: [
+      "오래된 철길과 도심 사이에서 잠들어 있던 청류천이 시민을 위한 산책로로 정비됐습니다. 이번에 문을 연 산책로는 청류천에서 철길까지 이어지며, 걷는 속도도 도심의 다른 길과는 조금 다르게 느껴집니다.",
+      "산책로 주변에는 계절의 변화를 느낄 수 있는 식재와 휴식 공간이 마련됐습니다. 주민들은 가까운 곳에서 자연을 즐길 수 있게 됐다며 반가움을 전했습니다.",
+      "관계자는 앞으로도 시민들의 의견을 반영해 시설을 점검하고, 안전하고 쾌적한 보행 환경을 유지하겠다고 밝혔습니다."
+    ]
+  },
+  {
+    id: "article-002",
+    category: "사회",
+    title: "밤을 잇는 심야버스, 새 노선은 어디로 가나",
+    subtitle: "늦은 시간 귀가하는 시민을 위한 교통 대책이 논의되고 있습니다.",
+    date: "2026.12.21",
+    time: "22:20",
+    author: "H.I.D. 뉴스 편집부",
+    image: "news-images/article-002.jpg",
+    imageAlt: "도심의 심야버스",
+    summary: "교통 공백 지역과 늦은 시간대 이동 수요를 살펴봅니다.",
+    briefing: true,
+    body: [
+      "심야 시간대 대중교통 이용이 어려운 지역을 중심으로 신규 버스 노선 도입 논의가 이어지고 있습니다.",
+      "시민들은 막차 이후에도 이동할 수 있는 선택지가 필요하다고 말합니다. 노선이 확정되기 전까지 관계 기관은 이용 수요와 운행 효율을 함께 검토할 예정입니다."
+    ]
+  },
+  {
+    id: "article-003",
+    category: "문화",
+    title: "작은 서점에서 만나는 겨울의 오래된 문장",
+    subtitle: "동네 책방들이 겨울을 맞아 작은 낭독회를 엽니다.",
+    date: "2026.12.20",
+    time: "18:40",
+    author: "H.I.D. 문화부",
+    image: "news-images/article-003.jpg",
+    imageAlt: "책이 진열된 작은 서점",
+    summary: "책과 사람이 만나는 동네 서점의 겨울 프로그램을 소개합니다.",
+    body: [
+      "동네 곳곳의 작은 서점들이 겨울을 맞아 독자들과 함께하는 낭독회와 북토크를 준비했습니다.",
+      "참가자들은 각자 기억에 남는 문장을 소개하고, 책을 읽으며 떠올린 생각을 나눌 예정입니다."
+    ]
+  },
+  {
+    id: "article-004",
+    category: "과학·기술",
+    title: "공공도서관에서 만나는 새로운 디지털 안내",
+    subtitle: "도서관 이용 정보를 더 쉽게 찾을 수 있도록 안내 체계가 바뀝니다.",
+    date: "2026.12.19",
+    time: "08:10",
+    author: "H.I.D. 과학·기술부",
+    image: "news-images/article-004.jpg",
+    imageAlt: "공공도서관 내부",
+    summary: "디지털 안내 서비스 도입으로 달라지는 도서관 이용 환경을 살펴봅니다.",
+    body: [
+      "일부 공공도서관에서 시설 안내와 자료 검색을 돕는 디지털 안내 서비스를 시범 운영합니다.",
+      "이용자는 안내 화면을 통해 자료 위치와 프로그램 정보를 확인할 수 있습니다. 운영 기관은 이용자 의견을 수렴해 서비스 개선에 반영할 계획입니다."
+    ]
+  },
+  {
+    id: "article-005",
+    category: "사회",
+    title: "골목길 안전 점검, 겨울철 보행 환경 살핀다",
+    subtitle: "주민과 관계 기관이 함께 생활권 주변의 안전 시설을 점검했습니다.",
+    date: "2026.12.18",
+    time: "07:50",
+    author: "H.I.D. 뉴스 편집부",
+    image: "news-images/article-005.jpg",
+    imageAlt: "겨울철 주택가 골목길",
+    summary: "보행 취약 구간과 조명 시설을 중심으로 안전 점검이 진행됐습니다.",
+    body: [
+      "겨울철을 앞두고 주택가 골목길과 보행 취약 구간을 대상으로 안전 점검이 진행됐습니다.",
+      "점검에서는 보안등 작동 여부와 보도 상태, 시야를 가리는 장애물 등을 살폈습니다. 확인된 사항은 담당 부서에 전달해 후속 조치를 진행할 예정입니다."
+    ]
+  }
+];
+
+const app = document.getElementById("app");
+const searchPanel = document.getElementById("searchForm");
+const searchInput = document.getElementById("searchInput");
+
+function escapeHTML(value = "") {
+  return String(value).replace(/[&<>"']/g, char => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;"
+  }[char]));
+}
+function sortedNews() {
+  return [...NEWS].sort((a, b) => `${b.date} ${b.time || ""}`.localeCompare(`${a.date} ${a.time || ""}`));
+}
+function articleURL(id) { return `#/article/${encodeURIComponent(id)}`; }
+function imageHTML(item, className = "thumb") {
+  const src = escapeHTML(item.image || "");
+  const alt = escapeHTML(item.imageAlt || item.title);
+  return `<img class="${className}" src="${src}" alt="${alt}" loading="lazy" onerror="this.outerHTML='<div class=&quot;${className} image-placeholder&quot;>H.I.D. NEWS</div>'">`;
+}
+function cardHTML(item) {
+  return `<article class="news-card">
+    <a href="${articleURL(item.id)}">${imageHTML(item)}
+      <div class="category-label">${escapeHTML(item.category)}</div>
+      <h3>${escapeHTML(item.title)}</h3>
+    </a>
+    <p>${escapeHTML(item.summary)}</p>
+    <div class="news-meta">${escapeHTML(item.date)}</div>
+  </article>`;
+}
+function resultHTML(item) {
+  return `<article class="result-item">
+    <a href="${articleURL(item.id)}">${imageHTML(item)}</a>
+    <div>
+      <div class="category-label">${escapeHTML(item.category)}</div>
+      <a href="${articleURL(item.id)}"><h2>${escapeHTML(item.title)}</h2></a>
+      <p>${escapeHTML(item.summary)}</p>
+      <div class="news-meta">${escapeHTML(item.date)} · ${escapeHTML(item.author || "H.I.D. 뉴스")}</div>
+      <a class="text-link" href="${articleURL(item.id)}">기사 보기 →</a>
+    </div>
+  </article>`;
+}
+function updateNav(category = "전체") {
+  document.querySelectorAll(".main-nav a[data-category]").forEach(link => {
+    link.classList.toggle("active", link.dataset.category === category);
+  });
+}
+function renderHome() {
+  updateNav("전체");
+  const all = sortedNews();
+  const featured = all.find(item => item.featured) || all[0];
+  const briefs = all.filter(item => item.briefing && item.id !== featured.id).slice(0, 5);
+  const latest = all.filter(item => item.id !== featured.id).slice(0, 3);
+  app.innerHTML = `
+    <section class="home-feature">
+      <a class="feature-card" href="${articleURL(featured.id)}">
+        ${imageHTML(featured, "feature-image")}
+        <div class="feature-copy">
+          <div class="category-label">${escapeHTML(featured.category)}</div>
+          <h1>${escapeHTML(featured.title)}</h1>
+          <p>${escapeHTML(featured.summary)}</p>
+          <span class="read-more">기사 보기 →</span>
+        </div>
+      </a>
+      <aside class="briefing">
+        <h2>뉴스 브리핑</h2>
+        ${briefs.length ? briefs.map(item => `<a class="briefing-item" href="${articleURL(item.id)}">
+          <time>${escapeHTML(item.time || "")}　${escapeHTML(item.category)}</time>
+          <strong>${escapeHTML(item.title)}</strong>
+        </a>`).join("") : '<p class="page-description">등록된 브리핑이 없습니다.</p>'}
+      </aside>
+    </section>
+    <section class="news-section">
+      <div class="section-heading"><h2>최신 뉴스</h2><a class="text-link" href="#/category/전체">전체 기사 보기 →</a></div>
+      <div class="news-grid">${latest.map(cardHTML).join("")}</div>
+    </section>`;
+}
+function renderCategory(category) {
+  const normalized = category === "전체" ? "전체" : category;
+  const items = sortedNews().filter(item => normalized === "전체" || item.category === normalized);
+  updateNav(normalized);
+  app.innerHTML = `<div class="eyebrow">NEWS CATEGORY</div>
+    <h1 class="page-title">${escapeHTML(normalized)} 뉴스</h1>
+    <p class="page-description">H.I.D. 뉴스의 ${escapeHTML(normalized)} 분야 기사를 확인하세요.</p>
+    <div class="result-count">총 ${items.length}건의 기사</div>
+    <div class="result-list">${items.length ? items.map(resultHTML).join("") : emptyHTML("등록된 기사가 없습니다.", "다른 카테고리를 선택하거나 나중에 다시 확인해 주세요.")}</div>`;
+}
+function emptyHTML(title, description) {
+  return `<div class="empty-state"><strong>${escapeHTML(title)}</strong><p>${escapeHTML(description)}</p></div>`;
+}
+function renderSearch(query) {
+  updateNav("");
+  const q = query.trim().toLocaleLowerCase();
+  const items = sortedNews().filter(item =>
+    [item.title, item.subtitle, item.summary, item.category, ...(item.body || [])]
+      .join(" ").toLocaleLowerCase().includes(q)
+  );
+  app.innerHTML = `<div class="eyebrow">NEWS SEARCH</div>
+    <h1 class="page-title">뉴스 검색</h1>
+    <p class="page-description">관심 있는 키워드로 H.I.D. 뉴스를 찾아보세요.</p>
+    <form class="search-panel open inline-search" id="inlineSearchForm">
+      <label class="sr-only" for="inlineSearchInput">뉴스 검색어</label>
+      <input id="inlineSearchInput" type="search" value="${escapeHTML(query)}" placeholder="검색어를 입력하세요.">
+      <button type="submit">검색</button>
+    </form>
+    <div class="result-count">'${escapeHTML(query)}' 검색 결과 ${items.length}건</div>
+    <div class="result-list">${items.length ? items.map(resultHTML).join("") : emptyHTML(`'${query}'에 대한 검색 결과가 없습니다.`, "검색어를 확인하거나 다른 키워드로 검색해 주세요.")}</div>`;
+  const inlineForm = document.getElementById("inlineSearchForm");
+  inlineForm.addEventListener("submit", event => {
+    event.preventDefault();
+    const value = document.getElementById("inlineSearchInput").value.trim();
+    if (value) location.hash = `#/search/${encodeURIComponent(value)}`;
+  });
+}
+function renderArticle(id) {
+  updateNav("");
+  const all = sortedNews();
+  const index = all.findIndex(item => item.id === id);
+  const item = all[index];
+  if (!item) {
+    app.innerHTML = emptyHTML("기사를 찾을 수 없습니다.", "삭제되었거나 주소가 잘못된 기사일 수 있습니다.") + '<p><a class="text-link" href="#/">메인으로 돌아가기 →</a></p>';
+    return;
+  }
+  const previous = all[index + 1];
+  const next = all[index - 1];
+  app.innerHTML = `<article class="article">
+    <div class="breadcrumb"><a href="#/">홈</a> / <a href="#/category/${encodeURIComponent(item.category)}">${escapeHTML(item.category)}</a></div>
+    <div class="category-label">${escapeHTML(item.category)}</div>
+    <h1>${escapeHTML(item.title)}</h1>
+    <p class="article-subtitle">${escapeHTML(item.subtitle || item.summary || "")}</p>
+    <div class="article-byline">${escapeHTML(item.date)} ${escapeHTML(item.time || "")}　|　${escapeHTML(item.author || "H.I.D. 뉴스 편집부")}</div>
+    ${imageHTML(item, "article-image")}
+    <p class="image-caption">${escapeHTML(item.imageAlt || "")}</p>
+    <div class="article-body">${(item.body || []).map(paragraph => `<p>${escapeHTML(paragraph)}</p>`).join("")}</div>
+    <nav class="article-navigation" aria-label="이전 다음 기사">
+      <a class="article-nav-link" href="${previous ? articleURL(previous.id) : "#"}" ${previous ? "" : 'aria-disabled="true"'}><span>← 이전 기사</span><strong>${previous ? escapeHTML(previous.title) : "이전 기사가 없습니다."}</strong></a>
+      <a class="article-nav-link next" href="${next ? articleURL(next.id) : "#"}" ${next ? "" : 'aria-disabled="true"'}><span>다음 기사 →</span><strong>${next ? escapeHTML(next.title) : "다음 기사가 없습니다."}</strong></a>
+    </nav>
+  </article>`;
+}
+function route() {
+  const parts = decodeURIComponent(location.hash.replace(/^#\/?/, "")).split("/");
+  if (!parts[0]) {
+    searchPanel.classList.remove("open");
+    renderHome();
+  } else if (parts[0] === "article" && parts[1]) {
+    searchPanel.classList.remove("open");
+    renderArticle(parts[1]);
+  } else if (parts[0] === "category") {
+    searchPanel.classList.remove("open");
+    renderCategory(parts[1] || "전체");
+  } else if (parts[0] === "search") {
+    searchPanel.classList.add("open");
+    searchInput.value = parts.slice(1).join("/");
+    renderSearch(parts.slice(1).join("/"));
+  } else {
+    renderHome();
+  }
+  window.scrollTo(0, 0);
+}
+
+document.getElementById("searchToggle").addEventListener("click", () => {
+  searchPanel.classList.toggle("open");
+  if (searchPanel.classList.contains("open")) searchInput.focus();
+});
+searchPanel.addEventListener("submit", event => {
+  event.preventDefault();
+  const query = searchInput.value.trim();
+  if (query) location.hash = `#/search/${encodeURIComponent(query)}`;
+});
+document.getElementById("today").textContent = new Intl.DateTimeFormat("ko-KR", {
+  year: "numeric", month: "long", day: "numeric", weekday: "short"
+}).format(new Date());
+window.addEventListener("hashchange", route);
+route();
