@@ -70,20 +70,20 @@ button { cursor: pointer; }
   padding: 0 24px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   position: relative;
   border-bottom: 1px solid #f0f0f0;
 }
 
 .brand {
-  position: static;
-  transform: none;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
   white-space: nowrap;
   font-size: 23px;
   line-height: 1;
   font-weight: 800;
   letter-spacing: -.055em;
-  margin-right: auto;
 }
 
 .search-toggle {
@@ -144,7 +144,7 @@ button { cursor: pointer; }
   background: var(--blue);
 }
 
-/* 검색창 - 화면 오른쪽 정렬 */
+/* 검색창 */
 .search-panel {
   display: none;
   width: 100%;
