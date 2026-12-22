@@ -549,12 +549,14 @@ function renderAbout() {
       <p class="about-subtitle">데스타인 지상파 공영방송국</p>
       <div class="about-divider"></div>
       <p>
-        H.I.D. 뉴스는 데스타인 각지에서 발생하는 주요 소식과 사회·지역·문화·과학 분야의 다양한 정보를 전달하는 지상파 공영방송국입니다.
+        헤임달은 다양한 정보와 소식을 전달하고 사람들의 일상과 문화를 기록하는 역할을 맡고 있다. 공공의 이익을 최우선으로 삼으며, 누구나 자유롭게 정보를 접할 수 있는 환경을 조성하는 것을 목표로 합니다.
       </p>
       <p>
-        정확하고 균형 잡힌 보도를 바탕으로 시민에게 필요한 정보를 전달합니다.
+        <a href="https://app.notion.com/p/42fcf3c1d5ad80119619f39ee45e6050" target="_blank" style="color:#0066cc; text-decoration:none;">
+          제4기둥 유나이티드 개척대 헤임달 소속 자세히 보기
+        </a>
       </p>
-      <a class="text-link" href="#/">메인 페이지로 돌아가기 →</a>
+      <a class="text-link" href="#/">메인 페이지로 돌아가기 ← </a>
     </article>
   `;
 }
