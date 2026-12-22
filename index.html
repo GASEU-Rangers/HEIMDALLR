@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HEIMDALLR NEWS WEBSITE">
+  <title>H.I.D. NEWS </title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="top-strip">
+    <div class="top-strip-inner">
+      <span class="top-brand">H.I.D.</span>
+      <time id="today" aria-label="대한민국 서울 기준 날짜"></time>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#/" aria-label="H.I.D. 뉴스 홈">H.I.D. 뉴스</a>
+    <button class="search-toggle" id="searchToggle" type="button" aria-label="검색창 열기">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    </button>
+  </header>
+
+  <nav class="main-nav" aria-label="뉴스 카테고리">
+    <a href="#/" data-category="홈" class="active">⌂</a>
+    <a href="#/category/전체" data-category="전체">전체 뉴스</a>
+    <a href="#/category/사회" data-category="사회">사회</a>
+    <a href="#/category/과학·기술" data-category="과학·기술">과학·기술</a>
+    <a href="#/category/문화" data-category="문화">문화</a>
+  </nav>
+
+  <form class="search-panel" id="searchForm">
+    <label class="sr-only" for="searchInput">뉴스 검색</label>
+    <input id="searchInput" type="search" placeholder="검색어를 입력하세요.">
+    <button type="submit">검색</button>
+  </form>
+
+  <main id="app" class="page-shell" aria-live="polite"></main>
+
+  <footer class="site-footer">
+    <div class="footer-meta">
+      <div class="footer-meta-inner">
+        <p>H.I.D. 뉴스 | 온새미로시 메트로폴리탄 벨리구 | 대표이사 : 페도트 아가판겔로비치 보르노프 | 편집인 : 모노폴리</p>
+        <p>등록일자 : <time id="footerDate"></time> | 발행일자 : <time id="footerPublishDate"></time></p>
+      </div>
+    </div>
+    <div class="footer-main">
+      <div class="footer-main-inner">
+        <div class="footer-identity">
+          <strong>H.I.D. NEWS</strong>
+          <span>데스타인 지상파 공영방송국</span>
+        </div>
+        <a href="#/">헤임달</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
