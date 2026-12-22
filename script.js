@@ -6,14 +6,14 @@
 
 const NEWS = [
   {
-    id: "article-005",
+    id: "article-001",
     category: "사회",
-    title: "전국강자전, 올해도 어김없이 데스타인 전국의 강자들이 모인다.",
-    subtitle: "데스타인 대표 축제, 전국강자전 올해도 열풍, 그로인한 소상공인 웃는다.",
+    title: "철길 아래 물길, 청류천이 시민의 산책로로 돌아온다",
+    subtitle: "도심을 가로지르는 1.8km 산책로가 시민 곁으로 돌아옵니다.",
     date: "2026.12.22",
     time: "10:00",
     author: "H.I.D. 뉴스 편집부",
-    image: "news-images/article-005.jpg",
+    image: "news-images/article-001.jpg",
     imageAlt: "청류천 산책로와 철교",
     summary: "도심을 가로지르는 1.8km 산책로가 다시 시민 곁으로 돌아옵니다.",
     briefing: true,
@@ -25,11 +25,14 @@ const NEWS = [
     ]
   },
   {
-    id: article-003",
+    id: "article-002",
+    category: "사회",
+    title: "밤을 잇는 심야버스, 새 노선은 어디로 가나",
+    subtitle: "늦은 시간 귀가하는 시민을 위한 교통 대책이 논의되고 있습니다.",
     date: "2026.12.21",
     time: "22:20",
     author: "H.I.D. 뉴스 편집부",
-    image: "news-images/article-004.jpg",
+    image: "news-images/article-002.jpg",
     imageAlt: "도심의 심야버스",
     summary: "교통 공백 지역과 늦은 시간대 이동 수요를 살펴봅니다.",
     briefing: true,
@@ -41,7 +44,7 @@ const NEWS = [
   {
     id: "article-003",
     category: "문화",
-    title: "멜리플루어스 극성 악잘 팬들 암거래... 모르는 척. ",
+    title: "작은 서점에서 만나는 겨울의 오래된 문장",
     subtitle: "동네 책방들이 겨울을 맞아 작은 낭독회를 엽니다.",
     date: "2026.12.20",
     time: "18:40",
@@ -55,14 +58,14 @@ const NEWS = [
     ]
   },
   {
-    id: "article-002",
+    id: "article-004",
     category: "과학·기술",
-    title: "이상악단 이데아 고아원 정기 후원 프로젝트 계획 공개.",
+    title: "공공도서관에서 만나는 새로운 디지털 안내",
     subtitle: "도서관 이용 정보를 더 쉽게 찾을 수 있도록 안내 체계가 바뀝니다.",
     date: "2026.12.19",
     time: "08:10",
     author: "H.I.D. 과학·기술부",
-    image: "news-images/article-002.jpg",
+    image: "news-images/article-004.jpg",
     imageAlt: "공공도서관 내부",
     summary: "디지털 안내 서비스 도입으로 달라지는 도서관 이용 환경을 살펴봅니다.",
     body: [
@@ -71,14 +74,14 @@ const NEWS = [
     ]
   },
   {
-    id: "article-001",
+    id: "article-005",
     category: "사회",
     title: "골목길 안전 점검, 겨울철 보행 환경 살핀다",
     subtitle: "주민과 관계 기관이 함께 생활권 주변의 안전 시설을 점검했습니다.",
     date: "2026.12.18",
     time: "07:50",
     author: "H.I.D. 뉴스 편집부",
-    image: "news-images/article-001.jpg",
+    image: "news-images/article-005.jpg",
     imageAlt: "겨울철 주택가 골목길",
     summary: "보행 취약 구간과 조명 시설을 중심으로 안전 점검이 진행됐습니다.",
     body: [
