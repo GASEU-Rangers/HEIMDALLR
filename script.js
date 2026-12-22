@@ -25,7 +25,7 @@ const NEWS = [
     ]
   },
   {
-    id: 호",
+    id: article-003",
     date: "2026.12.21",
     time: "22:20",
     author: "H.I.D. 뉴스 편집부",
