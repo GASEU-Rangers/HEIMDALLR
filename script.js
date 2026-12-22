@@ -25,7 +25,7 @@ const NEWS = [
     time: "10:00",
     author: "H.I.D. 뉴스 편집부",
     image: "news-images/article-001.jpg",
-    imageAlt: "무무도장 전국강자전을 실시하는 격전평.",
+    imageAlt: "올해 전국강자전 16강 대진표.",
     summary: "전국에서 모인 무인들, 전국강자전… 온새미로로 모였다.",
     briefing: true,
     featured: true,
